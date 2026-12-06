@@ -1,0 +1,93 @@
+# Build outputs
+obj_dir/
+sim_build*/
+sim/obj_dir/
+sim/sim_build*/
+*.vcd
+*.log
+*.out
+
+# Verilator
+*.cpp
+*.h
+*.mk
+*.o
+*.a
+*.so
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Simulation results
+sim/results.xml
+sim/sim_build/
+
+# Documentation (excluded per request)
+docs/
+assets/
+
+# AI/Skills configs
+.agents/
+
+# Sponsor proposal
+docs/SPONSOR_PROPOSAL.md
+
+# Portfolio / personal
+docs/08_PORTFOLIO_BIO.md
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Caravel/OpenLane runs
+target_sky130/runs/
+*.gds
+*.lef
+*.spice
+*.mag
+*.cdl
+*.vst
+*.spef
+*.def
+*.odb
+
+# FPGA build
+target_fpga/build/
+*.bit
+*.bin
+*.rpt
+
+# Verilator coverage
+coverage.dat
+coverage.xml
+coverage.html
+
+# Python test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local config
+local.conf
+*.local
